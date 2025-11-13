@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System
 
 A RESTful API for managing students built with Spring Boot.
@@ -37,3 +38,7 @@ A RESTful API for managing students built with Spring Boot.
     "course": "Software Engineer",
     "age": 24
 }
+=======
+# student-management-system
+Student Management REST API using Spring Boot
+>>>>>>> 63a29130e089576c3c2cb7a2416eb2a6e89b97b8
